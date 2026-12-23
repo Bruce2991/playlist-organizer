@@ -62,7 +62,7 @@ python playlist_organizer.py --src "D:\Music" --index 库索引.csv
 
 ## 配套插件
 
-浏览器端「歌单清单导出」插件可从网页版歌单页一键导出清单：见 [playlist-export-extension](https://github.com/Bruce2991)（仓库名待定），或使用分发包里附带的 `歌单清单导出插件/`。
+浏览器端「歌单清单导出」插件可从网页版歌单页一键导出清单：见 [playlist-export-extension](https://github.com/Bruce2991/playlist-export-extension)，或使用分发包里附带的 `歌单清单导出插件/`。
 
 ## 已知边界
 
