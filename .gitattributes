@@ -1,0 +1,7 @@
+# 统一换行，避免 Windows/Linux 互相改行
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.zip binary
+*.exe binary

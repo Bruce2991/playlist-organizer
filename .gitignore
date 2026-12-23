@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+
+# 打包产物
+build/
+dist/
+
+# 打好的分发包与本地数据
+分发包/
+*.zip
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
